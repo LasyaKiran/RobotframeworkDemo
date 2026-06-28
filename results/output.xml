@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.14 on win32)" generated="2026-06-28T18:35:18.245643" rpa="false" schemaversion="5">
+<suite id="s1" name="SampleAutomation" source="C:\Users\kiran\Automation using Python Robotframework\SampleAutomation">
+<suite id="s1-s1" name="Tests" source="C:\Users\kiran\Automation using Python Robotframework\SampleAutomation\Tests">
+<suite id="s1-s1-s1" name="Login" source="C:\Users\kiran\Automation using Python Robotframework\SampleAutomation\Tests\Login.robot">
+<test id="s1-s1-s1-t1" name="Login to Application" line="10">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-06-28T18:35:18.998326" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\kiran\\Automation using Python Robotframework\\SampleAutomation\\results\\browser\\traces\\temp\\8e764ef7-3159-4a29-bf98-d1e7199f0689"}</msg>
+<msg time="2026-06-28T18:35:19.066428" level="INFO">Starting Browser process C:\Users\kiran\Automation using Python Robotframework\SampleAutomation\venv\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:58161</msg>
+<msg time="2026-06-28T18:35:21.384534" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\kiran\\Automation using Python Robotframework\\SampleAutomation\\results\\browser\\traces\\temp\\8e764ef7-3159-4a29-bf98-d1e7199f0689"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-06-28T18:35:18.996814" elapsed="2.389610"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-06-28T18:35:21.390944" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-06-28T18:35:21.436605" level="INFO">Successfully created context. </msg>
+<msg time="2026-06-28T18:35:21.437448" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-06-28T18:35:21.388873" elapsed="0.049393"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-28T18:35:24.842185" level="INFO">Successfully initialized new page object and opened url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</msg>
+<arg>https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-28T18:35:21.439126" elapsed="3.404314"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-28T18:35:24.846631" level="INFO">Fills the text 'Admin' in the given field.</msg>
+<arg>${username}</arg>
+<arg>Admin</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-28T18:35:24.844353" elapsed="0.488095"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-28T18:35:25.334085" level="INFO">Fills the text 'admin123' in the given field.</msg>
+<arg>${password}</arg>
+<arg>admin123</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-28T18:35:25.333031" elapsed="0.019459"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-28T18:35:25.354817" level="INFO">Clicks the element '//button[@type='submit']'.</msg>
+<arg>${button}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-28T18:35:25.353616" elapsed="1.331224"/>
+</kw>
+<msg time="2026-06-28T18:35:26.787510" level="INFO">Switching context to context=f242cf3f-44c9-445a-8250-525b5748a502 in CURRENT</msg>
+<msg time="2026-06-28T18:35:26.796741" level="INFO">Successfully changed active context: context=f242cf3f-44c9-445a-8250-525b5748a502</msg>
+<msg time="2026-06-28T18:35:26.827288" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-06-28T18:35:18.992064" elapsed="7.693939"/>
+</test>
+<status status="PASS" start="2026-06-28T18:35:18.326478" elapsed="8.503454"/>
+</suite>
+<status status="PASS" start="2026-06-28T18:35:18.318444" elapsed="8.550364"/>
+</suite>
+<status status="PASS" start="2026-06-28T18:35:18.262851" elapsed="8.726542"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="SampleAutomation" id="s1" pass="1" fail="0" skip="0">SampleAutomation</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">SampleAutomation.Tests</stat>
+<stat name="Login" id="s1-s1-s1" pass="1" fail="0" skip="0">SampleAutomation.Tests.Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
